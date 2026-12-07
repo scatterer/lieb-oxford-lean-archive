@@ -1,0 +1,25 @@
+'LiebOxfordChallengeC0.liebOxford_stock_mathlib_C0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiebOxfordChallengeC0.liebOxford_ennreal_additive_stock_mathlib_C0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LiebOxfordChallengeC0.liebOxford_wavefunction_unconditional_stock_mathlib_C0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LiebOxfordChallengeC0.liebOxford_classical_stock_mathlib_C0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiebOxfordChallengeC0.liebOxford_stock_mathlib_two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiebOxfordChallengeC0.liebOxford_ennreal_additive_stock_mathlib_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LiebOxfordChallengeC0.liebOxford_wavefunction_unconditional_stock_mathlib_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LiebOxfordChallengeC0.liebOxford_classical_stock_mathlib_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LiebOxfordChallengeC0.pauli_fermion_nonvacuity_and_converse_stock_mathlib' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LiebOxford.liebOxford_C0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiebOxford.liebOxford_1454984' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiebOxford.liebOxford_wavefunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiebOxford.liebOxford_wavefunction_ennreal' depends on axioms: [propext, Classical.choice, Quot.sound]

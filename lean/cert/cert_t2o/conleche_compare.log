@@ -1,0 +1,14 @@
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: stats: phases: parse 3.3s (index 0.0s), check 6.7s
+con-leche: stats: check pool: 6.701s wall, 128 workers, 54458 records, busy 719.526s (83.8%); tail 1.198s after the last start, 128 busy then, 28.453s worker-time in it (18.5%)
+con-leche: stats: peak RSS 1.16 GiB
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: stats: phases: parse 11.3s (index 0.1s), check 1.8s
+con-leche: stats: check pool: 1.824s wall, 128 workers, 32401 records, busy 194.239s (83.1%); tail 0.205s after the last start, 128 busy then, 2.344s worker-time in it (8.9%)
+con-leche: stats: peak RSS 1.16 GiB
+con-leche: accepted 32401 declarations, 5 axioms justified by the solution /home/gkp/lo_fleet/lean436/final_submission_v3/cert_t2o/solution.ndjson (54458 declarations accepted) (--verified)
+con-leche: theorem LiebOxfordChallengeT2O.liebOxford_stock_mathlib_T2O justified by the solution
+con-leche: theorem LiebOxfordChallengeT2O.liebOxford_ennreal_additive_stock_mathlib_T2O justified by the solution
+con-leche: theorem LiebOxfordChallengeT2O.liebOxford_wavefunction_unconditional_stock_mathlib_T2O justified by the solution
+con-leche: theorem LiebOxfordChallengeT2O.liebOxford_classical_stock_mathlib_T2O justified by the solution
+con-leche: theorem LiebOxfordChallengeT2O.pauli_fermion_nonvacuity_and_converse_stock_mathlib justified by the solution

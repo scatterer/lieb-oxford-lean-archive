@@ -1,0 +1,17 @@
+'LiebOxfordChallengeT2O.liebOxford_stock_mathlib_T2O' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiebOxfordChallengeT2O.liebOxford_ennreal_additive_stock_mathlib_T2O' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LiebOxfordChallengeT2O.liebOxford_wavefunction_unconditional_stock_mathlib_T2O' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LiebOxfordChallengeT2O.liebOxford_classical_stock_mathlib_T2O' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LiebOxfordChallengeT2O.pauli_fermion_nonvacuity_and_converse_stock_mathlib' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LiebOxford.liebOxford_T2O' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiebOxford.liebOxford_wavefunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiebOxford.liebOxford_wavefunction_ennreal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiebOxford.Blueprint.T2O.gain' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,21 @@
+{
+ "challenge_module": "Challenge_C0",
+ "solution_module": "VerificationAudit_C0",
+ "theorem_names": [
+  "LiebOxfordChallengeC0.liebOxford_stock_mathlib_C0",
+  "LiebOxfordChallengeC0.liebOxford_ennreal_additive_stock_mathlib_C0",
+  "LiebOxfordChallengeC0.liebOxford_wavefunction_unconditional_stock_mathlib_C0",
+  "LiebOxfordChallengeC0.liebOxford_classical_stock_mathlib_C0",
+  "LiebOxfordChallengeC0.liebOxford_stock_mathlib_two_sided",
+  "LiebOxfordChallengeC0.liebOxford_ennreal_additive_stock_mathlib_two_sided",
+  "LiebOxfordChallengeC0.liebOxford_wavefunction_unconditional_stock_mathlib_two_sided",
+  "LiebOxfordChallengeC0.liebOxford_classical_stock_mathlib_two_sided",
+  "LiebOxfordChallengeC0.pauli_fermion_nonvacuity_and_converse_stock_mathlib"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

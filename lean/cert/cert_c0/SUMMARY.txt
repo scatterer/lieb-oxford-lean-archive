@@ -1,0 +1,30 @@
+== certify VerificationAudit_C0 (LiebOxfordChallengeC0.liebOxford_stock_mathlib_C0 LiebOxfordChallengeC0.liebOxford_ennreal_additive_stock_mathlib_C0 LiebOxfordChallengeC0.liebOxford_wavefunction_unconditional_stock_mathlib_C0 LiebOxfordChallengeC0.liebOxford_classical_stock_mathlib_C0 LiebOxfordChallengeC0.liebOxford_stock_mathlib_two_sided LiebOxfordChallengeC0.liebOxford_ennreal_additive_stock_mathlib_two_sided LiebOxfordChallengeC0.liebOxford_wavefunction_unconditional_stock_mathlib_two_sided LiebOxfordChallengeC0.liebOxford_classical_stock_mathlib_two_sided LiebOxfordChallengeC0.pauli_fermion_nonvacuity_and_converse_stock_mathlib) on thunder2 2026-11-30 18:31:56
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lean4export: rc=0 (45.58 s wall, 3794432 KB maxrss)
+5f95aa37cf8a1a88bcc8b778ce7bbb40172325a1f4d740270c0f8ed041728d57  /home/gkp/lo_fleet/lean436/final_submission_v3/cert_c0/solution.ndjson
+export records by key: {'ie': 8629273, 'app': 7417564, 'lam': 630261, 'forallE': 412272, 'in': 351627, 'str': 194043, 'num': 157584, 'const': 145676, 'thm': 42703, 'letE': 18893, 'def': 10407, 'il': 2920}
+axiom records: ['286', '1387', '2124']
+leanchecker_fresh: rc=0 (1101.06 s wall, 4112272 KB maxrss)
+nanoda: rc=0 (19.22 s wall, 852196 KB maxrss)
+lean4lean: rc=0 (202.31 s wall, 837576 KB maxrss)
+conleche: rc=0 (10.00 s wall, 803992 KB maxrss)
+lean4export_challenge: rc=0 (16.84 s wall, 3480692 KB maxrss)
+conleche_compare: rc=0 (13.32 s wall, 1232204 KB maxrss)
+--- tail nanoda
+Checked 56186 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+--- tail lean4lean
+[anonymous]:thmDecl LiebOxford.Blueprint.C0.Y.l7_of: lean4lean took 1161
+[anonymous]:thmDecl _private.LO_C0_Y_WaveSlab.0.LiebOxford.Blueprint.C0.Y.wave_slab_decay: lean4lean took 1214
+checked 54107 declarations
+--- tail conleche
+con-leche: stats: check pool: 8.275s wall, 16 workers, 54110 records, busy 125.797s (95.0%); tail 0.492s after the last start, 16 busy then, 1.590s worker-time in it (20.2%)
+con-leche: stats: peak RSS 0.76 GiB
+con-leche: accepted 54110 declarations (--verified)
+--- tail conleche_compare
+con-leche: theorem LiebOxfordChallengeC0.liebOxford_wavefunction_unconditional_stock_mathlib_two_sided justified by the solution
+con-leche: theorem LiebOxfordChallengeC0.liebOxford_classical_stock_mathlib_two_sided justified by the solution
+con-leche: theorem LiebOxfordChallengeC0.pauli_fermion_nonvacuity_and_converse_stock_mathlib justified by the solution
+--- tail leanchecker_fresh
+== done 2026-11-30 18:56:00

@@ -1,0 +1,17 @@
+{
+ "challenge_module": "Challenge_T2O",
+ "solution_module": "VerificationAudit_T2O",
+ "theorem_names": [
+  "LiebOxfordChallengeT2O.liebOxford_stock_mathlib_T2O",
+  "LiebOxfordChallengeT2O.liebOxford_ennreal_additive_stock_mathlib_T2O",
+  "LiebOxfordChallengeT2O.liebOxford_wavefunction_unconditional_stock_mathlib_T2O",
+  "LiebOxfordChallengeT2O.liebOxford_classical_stock_mathlib_T2O",
+  "LiebOxfordChallengeT2O.pauli_fermion_nonvacuity_and_converse_stock_mathlib"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}
