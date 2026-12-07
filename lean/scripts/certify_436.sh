@@ -16,7 +16,7 @@
 # Each step records its exit code, wall time and peak memory in $CERT_OUT/SUMMARY.txt (default <workspace>/cert).
 set -u
 set -o pipefail
-R=$HOME/lo_fleet/lean436
+R=${LEAN436_ROOT:?set LEAN436_ROOT to the directory that contains mathlib/}
 WS=$(cd "$1" && pwd); SOL=$2; CHAL=$3; shift 3; DECLS=("$@")
 export PATH=$R/toolchain/bin:$PATH TMPDIR=$R/tmp
 LP=$WS/.build:$R/mathlib/.lake/build/lib/lean

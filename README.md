@@ -26,7 +26,7 @@ The statement files import only Mathlib and present the targets with `sorry`. Th
 | `lean/SHA256SUMS` | SHA-256 hashes of the 77 sources |
 | `lean/lean-toolchain` | `leanprover/lean4:v4.36.0` |
 | `lean/scripts/replay_portable.sh` | Clean replay on any machine with Lean v4.36.0 and Mathlib v4.36.0 |
-| `lean/scripts/replay_436.sh`, `certify_436.sh` | The original certification scripts, with the paths of the host on which they ran |
+| `lean/scripts/replay_436.sh`, `certify_436.sh` | The original certification scripts; set `LEAN436_ROOT` to the directory that contains `mathlib/` |
 | `lean/cert/` | Certification record: replay log, per-export axiom logs, checker summaries, statement-comparison logs and configurations, export hashes |
 | `scripts/verify_constants.py` | Exact rational checks of the numerical constants used in Sections S1 and S2 of the Supplemental Material |
 

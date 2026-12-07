@@ -1,7 +1,7 @@
-== certify VerificationAudit_T2O (LiebOxfordChallengeT2O.liebOxford_stock_mathlib_T2O LiebOxfordChallengeT2O.liebOxford_ennreal_additive_stock_mathlib_T2O LiebOxfordChallengeT2O.liebOxford_wavefunction_unconditional_stock_mathlib_T2O LiebOxfordChallengeT2O.liebOxford_classical_stock_mathlib_T2O LiebOxfordChallengeT2O.pauli_fermion_nonvacuity_and_converse_stock_mathlib) on thunder2 2026-11-30 18:07:29
+== certify VerificationAudit_T2O (LiebOxfordChallengeT2O.liebOxford_stock_mathlib_T2O LiebOxfordChallengeT2O.liebOxford_ennreal_additive_stock_mathlib_T2O LiebOxfordChallengeT2O.liebOxford_wavefunction_unconditional_stock_mathlib_T2O LiebOxfordChallengeT2O.liebOxford_classical_stock_mathlib_T2O LiebOxfordChallengeT2O.pauli_fermion_nonvacuity_and_converse_stock_mathlib) on the build host 2026-11-30 18:07:29
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
 lean4export: rc=0 (55.88 s wall, 3814972 KB maxrss)
-631e3611edec8884c2478e233e901004944951487c9ebc91baa62fee5f68061d  /home/gkp/lo_fleet/lean436/final_submission_v3/cert_t2o/solution.ndjson
+631e3611edec8884c2478e233e901004944951487c9ebc91baa62fee5f68061d  $ROOT/final_submission_v3/cert_t2o/solution.ndjson
 export records by key: {'ie': 8888346, 'app': 7665360, 'lam': 636689, 'forallE': 415108, 'in': 353601, 'str': 195251, 'num': 158350, 'const': 146121, 'thm': 42992, 'letE': 19967, 'def': 10465, 'il': 2920}
 axiom records: ['286', '1387', '2124']
 leanchecker_fresh: rc=0 (1060.09 s wall, 4128576 KB maxrss)

@@ -1,9 +1,11 @@
 # Certification Record: Unified Holistic `submission_v3` (77 modules)
 
 **Date:** 30 November 2026
-**Host:** `thunder2.physics.uu.se` (nice 19)
+**Host:** a Linux build host (nice 19)
 **Toolchain:** Lean `v4.36.0` (commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`, Release) + stock Mathlib `v4.36.0`
 **Tree size:** **77 modules**, **37,132 lines** (`Challenge_C0.lean`, `Challenge_T2O.lean`, 73 proof modules, `VerificationAudit_C0.lean`, `VerificationAudit_T2O.lean`)
+
+*Edited 7 Dec 2026 for publication: in this record, the logs and the two original scripts, the host name and the home-directory path of the build are replaced by "the build host" and `$ROOT` (the directory that contains `mathlib/`). No other change was made.*
 
 ## Frozen Challenge Integrity
 

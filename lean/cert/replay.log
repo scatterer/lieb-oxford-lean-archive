@@ -1,6 +1,6 @@
-== fresh replay on thunder2, 2026-11-30 17:37:45
+== fresh replay on the build host, 2026-11-30 17:37:45
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-LEAN_PATH=~/lo_fleet/lean436/final_submission_v3/.build:~/lo_fleet/lean436/mathlib/.lake/build/lib/lean:~/lo_fleet/lean436/mathlib/.lake/packages/aesop/.lake/build/lib/lean:~/lo_fleet/lean436/mathlib/.lake/packages/batteries/.lake/build/lib/lean:~/lo_fleet/lean436/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:~/lo_fleet/lean436/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:~/lo_fleet/lean436/mathlib/.lake/packages/plausible/.lake/build/lib/lean:~/lo_fleet/lean436/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:~/lo_fleet/lean436/mathlib/.lake/packages/Qq/.lake/build/lib/lean
+LEAN_PATH=$ROOT/final_submission_v3/.build:$ROOT/mathlib/.lake/build/lib/lean:$ROOT/mathlib/.lake/packages/aesop/.lake/build/lib/lean:$ROOT/mathlib/.lake/packages/batteries/.lake/build/lib/lean:$ROOT/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:$ROOT/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:$ROOT/mathlib/.lake/packages/plausible/.lake/build/lib/lean:$ROOT/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:$ROOT/mathlib/.lake/packages/Qq/.lake/build/lib/lean
 sources match SHA256SUMS
 === lean Challenge_C0
 src/Challenge_C0.lean:84:8: warning: declaration uses `sorry`

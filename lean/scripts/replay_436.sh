@@ -8,7 +8,7 @@
 # no project overlays, no shared Blueprint build. Per module: `sorry` warnings are reported, any other
 # warning or error fails, leanchecker -v on sorry-free modules. Run it at nice 19 under guard_other_users.sh.
 set -u
-R=$HOME/lo_fleet/lean436
+R=${LEAN436_ROOT:?set LEAN436_ROOT to the directory that contains mathlib/}
 WS=$(cd "$1" && pwd)
 export PATH=$R/toolchain/bin:$PATH TMPDIR=$R/tmp
 LP=$WS/.build:$R/mathlib/.lake/build/lib/lean
