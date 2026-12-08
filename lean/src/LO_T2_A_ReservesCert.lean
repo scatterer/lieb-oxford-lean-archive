@@ -6,7 +6,7 @@ import LO_C0_Z_Coordinate
 
 Proves `strengthenedPrefix a > 0` for every `a ∈ (0, 1]` at `α = 199 / 200` directly via
 elementary algebraic concavity of the reduced Laurent factor `signFactorRStar` on `[1/4, 1]`
-(matching Proposition S7 of the Supplemental Material, with zero Bernstein polynomials).
+(matching Proposition S8 of the Supplemental Material, with zero Bernstein polynomials).
 -/
 
 open MeasureTheory Set

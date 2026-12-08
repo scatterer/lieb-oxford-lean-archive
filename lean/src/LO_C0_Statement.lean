@@ -468,7 +468,7 @@ def L17Statement : Prop :=
     Integrable z μ ∧ Integrable (fun u => ‖z u‖ ^ 2) μ ∧
     (Integrable e du → variance z ≤ ∫ t, e t ∂du)
 
-/-- Coordinate `T` and centered variance kernel `K T` regularity and bounds (Lemma S6 / Prop. S7). -/
+/-- Coordinate `T` and centered variance kernel `K T` regularity and bounds (Lemma S7 and Proposition S8 of the Supplemental Material). -/
 def CoordinateStatement : Prop :=
   ContDiffOn ℝ 1 T (Icc 0 1) ∧ (∀ t ∈ Icc (0 : ℝ) 1, 1 / 12 ≤ deriv T t) ∧
   T (1 / 64) = 1 / 768 ∧ deriv T (1 / 64) = 1 / 12 ∧ Integrates chargeMeasure T (149197 / 6881280) ∧

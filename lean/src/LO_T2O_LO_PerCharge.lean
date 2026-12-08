@@ -1,12 +1,12 @@
 import LO_T2O_Statement
 
 /-!
-# Lemma G: Per-Charge Inequality (`T2OPerChargeStatement`)
+# Lemma S14: Per-Charge Inequality (`T2OPerChargeStatement`)
 
 Proves `LiebOxford.Blueprint.T2O.LO.perCharge_of : T2OPackingStatement → T2OWeightStatement →
-T2OVariationStatement → T2OOccupancyStatement → T2OPerChargeStatement` (paper Lemma G of
-`OC_PROOF.md`). Combines the three abstract geometric bounds (cluster GEO) with the occupancy
-bound (Lemma B), the raw marginal identity (`T2.A.l0a`), and the stopping-ball mass identity
+T2OVariationStatement → T2OOccupancyStatement → T2OPerChargeStatement` (Lemma S14 of the
+Supplemental Material). Combines the three abstract geometric bounds (cluster GEO) with the occupancy
+bound (Lemma S10), the raw marginal identity (`T2.A.l0a`), and the stopping-ball mass identity
 `raw.M h y (raw.r h u y) = u` (`C0.X.l4`) via `ℝ≥0∞` Tonelli swaps before converting back to `ℝ`.
 -/
 
@@ -110,7 +110,7 @@ private lemma lintegral_finset_sum_pc {α ι : Type*} [MeasurableSpace α] (μ :
     simp_rw [Finset.sum_insert ha]
     rw [lintegral_add_left hfa, ih hfs]
 
-/-- Paper Lemma G (`T2OPerChargeStatement`): combines `T2OPackingStatement`, `T2OWeightStatement`,
+/-- Lemma S14 (`T2OPerChargeStatement`): combines `T2OPackingStatement`, `T2OWeightStatement`,
 `T2OVariationStatement`, and `T2OOccupancyStatement` to derive the per-charge inequality (G.1). -/
 theorem perCharge_of (hP : T2OPackingStatement) (hW : T2OWeightStatement)
     (hV : T2OVariationStatement) (hO : T2OOccupancyStatement) : T2OPerChargeStatement := by
@@ -201,7 +201,7 @@ theorem perCharge_of (hP : T2OPackingStatement) (hW : T2OWeightStatement)
       (continuous_const.sub (((continuous_fst.sub continuous_snd).norm.pow 2).div
         ((hR_cont.comp continuous_fst).pow 2) (fun p => pow_ne_zero 2 (hR_pos p.1).ne')))
       continuous_const
-  -- Lower bound on E ∫_ℋ q⁴ M via marginal identity, Lemma E, Tonelli, and M_y(r(y)) = u.
+  -- Lower bound on E ∫_ℋ q⁴ M via marginal identity, Lemma S12, Tonelli, and M_y(r(y)) = u.
   let F : R3 → ℝ≥0∞ := fun x =>
     ∫⁻ y in packSet r, ENNReal.ofReal ((r y)⁻¹ ^ 4 * packWeight r y x) ∂ν
   have hF_meas : Measurable F := by
@@ -298,7 +298,7 @@ theorem perCharge_of (hP : T2OPackingStatement) (hW : T2OWeightStatement)
       exact lintegral_const_mul' _ _ ENNReal.ofReal_ne_top
     rw [hstep2, ← mul_assoc, ← ENNReal.ofReal_mul (by norm_num)] at hstep1
     exact hstep1
-  -- Upper bound on E ∫_ℋ q⁴ M via Lemmas D and B on P-a.e. injective configurations.
+  -- Upper bound on E ∫_ℋ q⁴ M via Lemmas S11 and S10 on P-a.e. injective configurations.
   have hInjAE : ∀ᵐ X : Config N ∂P, Function.Injective X := by
     filter_upwards [hState.ae_all_pair_ne] with X hX i j heq
     by_contra hij
@@ -336,7 +336,7 @@ theorem perCharge_of (hP : T2OPackingStatement) (hW : T2OWeightStatement)
             ENNReal.ofReal (oCL u) * ENNReal.ofReal (meanOverlap h P) := by
           rw [lintegral_const, measure_univ, mul_one,
             lintegral_const_mul' _ _ ENNReal.ofReal_ne_top, hOv_enn]
-  -- Combine with Lemma F (`hV`) via the split `univ = goodSet r ∪ (goodSet r)ᶜ`.
+  -- Combine with Lemma S13 (`hV`) via the split `univ = goodSet r ∪ (goodSet r)ᶜ`.
   have hsplit_A4 :
       (∫⁻ y in goodSet r, ENNReal.ofReal ((r y)⁻¹ ^ 4) ∂ν) +
           (∫⁻ y in (goodSet r)ᶜ, ENNReal.ofReal ((r y)⁻¹ ^ 4) ∂ν) =

@@ -1,10 +1,10 @@
 import LO_T2O_Statement
 
 /-!
-# Lemma B: Occupancy Bound (`T2OOccupancyStatement`)
+# Lemma S10: Occupancy Bound (`T2OOccupancyStatement`)
 
-Proves `LiebOxford.Blueprint.T2O.LO.occupancy : T2OOccupancyStatement` (paper Lemma B of
-`OC_PROOF.md`). For any `TrialDensity`, any charge `u ∈ oWindow`, and any injective `N`-site
+Proves `LiebOxford.Blueprint.T2O.LO.occupancy : T2OOccupancyStatement` (Lemma S10 of the
+Supplemental Material). For any `TrialDensity`, any charge `u ∈ oWindow`, and any injective `N`-site
 configuration `X` (`N > 0`), each counted site `X i` with `0 < ‖X i - z‖ < raw.r h u z`
 satisfies `oGap u * (raw.r h u z)⁻¹ ^ 2 ≤ ‖siteResidualGradient h (X i) z‖`. Since the
 winner cells of `T2L5ConfigStatement` partition space and contain their own poles, at least
@@ -146,7 +146,7 @@ private lemma lintegral_finset_sum_aux {α ι : Type*} [MeasurableSpace α] (μ 
     simp_rw [Finset.sum_insert ha]
     rw [lintegral_add_left hfa, ih hfs]
 
-/-- Paper Lemma B (`T2OOccupancyStatement`): each counted non-winning site contributes at least
+/-- Lemma S10 (`T2OOccupancyStatement`): each counted non-winning site contributes at least
 `oGap u ^ 2 * (raw.r h u z)⁻¹ ^ 4` to the losing gradient energy. -/
 theorem occupancy : T2OOccupancyStatement := by
   intro h cap decay ht u hu N hN X hInj

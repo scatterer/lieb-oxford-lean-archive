@@ -1,10 +1,10 @@
 import LO_T2O_Statement
 
 /-!
-# Lemma A: Global Test (`T2OGlobalTestStatement`)
+# Lemma S9: Global Test (`T2OGlobalTestStatement`)
 
-Proves `LiebOxford.Blueprint.T2O.LO.globalTest : T2OGlobalTestStatement` (paper Lemma A of
-`OC_PROOF.md`). A small Euler deficit `oEulerDeficit h < oTau * raw.power h` bounds the
+Proves `LiebOxford.Blueprint.T2O.LO.globalTest : T2OGlobalTestStatement` (Lemma S9 of the
+Supplemental Material). A small Euler deficit `oEulerDeficit h < oTau * raw.power h` bounds the
 scalar deficit `Δ_B(99/100)` via concavity of `φ = B^{3/2}`, and comparing the centred second
 difference of `B` against that of `u^{2/3}` at `s = 99/100`, `d = 9/1000` forces
 `(99 / 100) * raw.power h ≤ ∫ y, raw.q h u y ^ 4 ∂ν` for every `u ∈ oWindow`.
@@ -132,7 +132,7 @@ private lemma rpow_two_thirds_second_diff :
     ring
   linarith
 
-/-- Paper Lemma A (`T2OGlobalTestStatement`): a small Euler deficit forces
+/-- Lemma S9 (`T2OGlobalTestStatement`): a small Euler deficit forces
 `∫ q_u⁴ dν ≥ (99/100) I` on the whole charge window `oWindow`. -/
 theorem globalTest : T2OGlobalTestStatement := by
   intro h cap decay ht hJ u hu

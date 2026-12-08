@@ -4,7 +4,7 @@ import LO1486_Quantum
 # Marginal Density Bridge and Canonical `textbookCLO` Bound
 
 Provides the minimal `MarginalDensity` and `textbookCLO` glue needed by `VerificationAudit_C0`
-to connect `LO_C0_Final` to the canonical Lieb–Loss–Solovej supremum constant `C_LO`.
+to connect `LO_C0_Final` to the canonical supremum definition of the Lieb–Oxford constant `C_LO`.
 -/
 
 open MeasureTheory

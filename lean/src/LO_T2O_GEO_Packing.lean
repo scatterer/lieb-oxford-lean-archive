@@ -1,6 +1,6 @@
 import LO_T2O_GEO_Common
 
-/-! Lemmas C and D: integrate the multiplicity of the midpoint balls and reverse the roles
+/-! Lemma S11 of the Supplemental Material: integrate the multiplicity of the midpoint balls and reverse the roles
 of the observation and overlap points. -/
 
 open MeasureTheory Set

@@ -1,30 +1,28 @@
-== certify VerificationAudit_T2O (LiebOxfordChallengeT2O.liebOxford_stock_mathlib_T2O LiebOxfordChallengeT2O.liebOxford_ennreal_additive_stock_mathlib_T2O LiebOxfordChallengeT2O.liebOxford_wavefunction_unconditional_stock_mathlib_T2O LiebOxfordChallengeT2O.liebOxford_classical_stock_mathlib_T2O LiebOxfordChallengeT2O.pauli_fermion_nonvacuity_and_converse_stock_mathlib) on the build host 2026-11-30 18:07:29
+== certify VerificationAudit_T2O (LiebOxfordChallengeT2O.liebOxford_stock_mathlib_T2O LiebOxfordChallengeT2O.liebOxford_ennreal_additive_stock_mathlib_T2O LiebOxfordChallengeT2O.liebOxford_wavefunction_unconditional_stock_mathlib_T2O LiebOxfordChallengeT2O.liebOxford_classical_stock_mathlib_T2O LiebOxfordChallengeT2O.pauli_fermion_nonvacuity_and_converse_stock_mathlib) on the build host 2026-12-07 22:20:40
 Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-lean4export: rc=0 (55.88 s wall, 3814972 KB maxrss)
-631e3611edec8884c2478e233e901004944951487c9ebc91baa62fee5f68061d  $ROOT/final_submission_v3/cert_t2o/solution.ndjson
+lean4export: rc=0 (31.48 s wall, 3781620 KB maxrss)
+631e3611edec8884c2478e233e901004944951487c9ebc91baa62fee5f68061d  $ROOT/final_submission_v4/cert_t2o/solution.ndjson
 export records by key: {'ie': 8888346, 'app': 7665360, 'lam': 636689, 'forallE': 415108, 'in': 353601, 'str': 195251, 'num': 158350, 'const': 146121, 'thm': 42992, 'letE': 19967, 'def': 10465, 'il': 2920}
 axiom records: ['286', '1387', '2124']
-leanchecker_fresh: rc=0 (1060.09 s wall, 4128576 KB maxrss)
-nanoda: rc=0 (20.24 s wall, 882888 KB maxrss)
-lean4lean: rc=0 (251.40 s wall, 853368 KB maxrss)
-conleche: rc=0 (11.40 s wall, 814704 KB maxrss)
-lean4export_challenge: rc=0 (16.66 s wall, 3482704 KB maxrss)
-conleche_compare: rc=0 (14.25 s wall, 1225056 KB maxrss)
+leanchecker_fresh: rc=0 (646.82 s wall, 4099108 KB maxrss)
+nanoda: rc=0 (12.95 s wall, 879620 KB maxrss)
+lean4lean: rc=0 (139.84 s wall, 844536 KB maxrss)
+conleche: rc=0 (6.41 s wall, 857904 KB maxrss)
+lean4export_challenge: rc=0 (10.95 s wall, 3459572 KB maxrss)
+conleche_compare: rc=0 (8.76 s wall, 1332844 KB maxrss)
 --- tail nanoda
 Checked 56536 declarations with no typechecker errors, 1 pretty printer errors: [
     "Unable to print axioms",
 ]
 --- tail lean4lean
-[anonymous]:thmDecl LiebOxford.Blueprint.C0.Y.l7_of: lean4lean took 1397
-[anonymous]:thmDecl _private.LO_C0_Y_WaveSlab.0.LiebOxford.Blueprint.C0.Y.wave_slab_decay: lean4lean took 1370
 checked 54455 declarations
 --- tail conleche
-con-leche: stats: check pool: 9.001s wall, 16 workers, 54458 records, busy 139.682s (96.9%); tail 0.288s after the last start, 16 busy then, 0.912s worker-time in it (19.7%)
-con-leche: stats: peak RSS 0.77 GiB
+con-leche: stats: check pool: 5.712s wall, 16 workers, 54458 records, busy 89.611s (98.0%); tail 0.130s after the last start, 16 busy then, 0.451s worker-time in it (21.6%)
+con-leche: stats: peak RSS 0.81 GiB
 con-leche: accepted 54458 declarations (--verified)
 --- tail conleche_compare
 con-leche: theorem LiebOxfordChallengeT2O.liebOxford_wavefunction_unconditional_stock_mathlib_T2O justified by the solution
 con-leche: theorem LiebOxfordChallengeT2O.liebOxford_classical_stock_mathlib_T2O justified by the solution
 con-leche: theorem LiebOxfordChallengeT2O.pauli_fermion_nonvacuity_and_converse_stock_mathlib justified by the solution
 --- tail leanchecker_fresh
-== done 2026-11-30 18:31:56
+== done 2026-12-07 22:35:22

@@ -1,12 +1,12 @@
 con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
-con-leche: stats: phases: parse 2.7s (index 0.0s), check 6.3s
-con-leche: stats: check pool: 6.376s wall, 128 workers, 54110 records, busy 661.472s (81.0%); tail 1.246s after the last start, 128 busy then, 25.401s worker-time in it (15.9%)
-con-leche: stats: peak RSS 1.17 GiB
+con-leche: stats: phases: parse 1.0s (index 0.0s), check 4.3s
+con-leche: stats: check pool: 4.365s wall, 128 workers, 54110 records, busy 463.456s (82.9%); tail 0.827s after the last start, 128 busy then, 20.660s worker-time in it (19.5%)
+con-leche: stats: peak RSS 1.25 GiB
 con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
-con-leche: stats: phases: parse 10.2s (index 0.1s), check 2.0s
-con-leche: stats: check pool: 2.023s wall, 128 workers, 32405 records, busy 221.143s (85.3%); tail 0.208s after the last start, 128 busy then, 2.563s worker-time in it (9.5%)
-con-leche: stats: peak RSS 1.17 GiB
-con-leche: accepted 32405 declarations, 9 axioms justified by the solution $ROOT/final_submission_v3/cert_c0/solution.ndjson (54110 declarations accepted) (--verified)
+con-leche: stats: phases: parse 6.3s (index 0.1s), check 1.5s
+con-leche: stats: check pool: 1.521s wall, 128 workers, 32405 records, busy 173.259s (88.9%); tail 0.134s after the last start, 128 busy then, 2.176s worker-time in it (12.6%)
+con-leche: stats: peak RSS 1.25 GiB
+con-leche: accepted 32405 declarations, 9 axioms justified by the solution $ROOT/final_submission_v4/cert_c0/solution.ndjson (54110 declarations accepted) (--verified)
 con-leche: theorem LiebOxfordChallengeC0.liebOxford_stock_mathlib_C0 justified by the solution
 con-leche: theorem LiebOxfordChallengeC0.liebOxford_ennreal_additive_stock_mathlib_C0 justified by the solution
 con-leche: theorem LiebOxfordChallengeC0.liebOxford_wavefunction_unconditional_stock_mathlib_C0 justified by the solution

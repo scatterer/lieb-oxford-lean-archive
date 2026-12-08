@@ -1,8 +1,6 @@
 Running Lean paranoid kernel on solution
 Lean paranoid kernel accepts the solution
 Running lean4lean kernel on solution
-[anonymous]:thmDecl LiebOxford.Blueprint.C0.Y.l7_of: lean4lean took 1205
-[anonymous]:thmDecl _private.LO_C0_Y_WaveSlab.0.LiebOxford.Blueprint.C0.Y.wave_slab_decay: lean4lean took 1232
 checked 54459 declarations
 lean4lean kernel accepts the solution
 Running nanoda kernel on solution

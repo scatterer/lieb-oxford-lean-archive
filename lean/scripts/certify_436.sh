@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Four-kernel certification of a compiled theorem on Lean v4.36.0 (chair, 25 Nov 2026).
+# Four-kernel certification of a compiled theorem on Lean v4.36.0.
 #
 #   [CERT_OUT=<dir>] bash certify_436.sh <workspace-dir> <solution-module> <challenge-module|-> <decl> [<decl> ...]
 #

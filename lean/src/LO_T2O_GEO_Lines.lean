@@ -1,6 +1,6 @@
 import LO_T2O_GEO_Common
 
-/-! Segment and radial estimates used by Lemma F. The radial estimate splits the line
+/-! Segment and radial estimates used in the proof of Lemma S13 of the Supplemental Material. The radial estimate splits the line
 integral at a positive distance from its endpoint before applying Cauchy–Schwarz. -/
 
 open MeasureTheory Set

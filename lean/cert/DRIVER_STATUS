@@ -1,12 +1,12 @@
-== driver start 2026-11-30 17:37:45
-/dev/mapper/ubuntu--vg-ubuntu--lv  877G  835G  5.8G 100% /
-replay rc=0 2026-11-30 18:07:29
-/dev/mapper/ubuntu--vg-ubuntu--lv  877G  835G  5.8G 100% /
-certify T2O rc=0 2026-11-30 18:31:56
-/dev/mapper/ubuntu--vg-ubuntu--lv  877G  835G  5.2G 100% /
-certify C0 rc=0 2026-11-30 18:56:00
-/dev/mapper/ubuntu--vg-ubuntu--lv  877G  836G  4.5G 100% /
-comparator cert_t2o: export rc=0/0; lake comparator --paranoid rc=0 (795 s) 2026-11-30 19:10:19
-/dev/mapper/ubuntu--vg-ubuntu--lv  877G  837G  3.9G 100% /
-comparator cert_c0: export rc=0/0; lake comparator --paranoid rc=0 (775 s) 2026-11-30 19:24:16
-/dev/mapper/ubuntu--vg-ubuntu--lv  877G  837G  3.3G 100% /
+== driver start 2026-12-07 22:03:25
+/dev/mapper/ubuntu--vg-ubuntu--lv  877G  784G   57G  94% /
+replay rc=0 2026-12-07 22:20:40
+/dev/mapper/ubuntu--vg-ubuntu--lv  877G  784G   57G  94% /
+certify T2O rc=0 2026-12-07 22:35:22
+/dev/mapper/ubuntu--vg-ubuntu--lv  877G  785G   56G  94% /
+certify C0 rc=0 2026-12-07 22:49:59
+/dev/mapper/ubuntu--vg-ubuntu--lv  877G  785G   56G  94% /
+comparator cert_t2o: export rc=0/0; lake comparator --paranoid rc=0 (542 s) 2026-12-07 22:59:46
+/dev/mapper/ubuntu--vg-ubuntu--lv  877G  786G   55G  94% /
+comparator cert_c0: export rc=0/0; lake comparator --paranoid rc=0 (529 s) 2026-12-07 23:09:19
+/dev/mapper/ubuntu--vg-ubuntu--lv  877G  787G   54G  94% /

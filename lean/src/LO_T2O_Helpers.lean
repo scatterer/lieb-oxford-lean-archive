@@ -8,10 +8,9 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 
 Six lemmas moved verbatim (proofs unchanged) from the certified Theorem 2 cluster C so that
 the observation-centred proof does not depend on any `LO_T2_C_*` module:
-`nu_ball_eq`, `nu_ball_toReal`, `nu_ball_lt_top` (from `LO_T2_C_Helpers`, Neon),
+`nu_ball_eq`, `nu_ball_toReal`, `nu_ball_lt_top` (from `LO_T2_C_Helpers`),
 `blichfeldtWeight_integrates`, `greedyKeep_comb` with its private recursion lemmas
-(from `LO_T2_C_Packing`, Neon), `integral_sqrt_mul_sqrt_le` (from `LO_T2_C_Sobolev`, Neon).
-Chair, 30 Nov 2026, after Neon's statement audit (LEAN_STMT_AUDIT_20261129, Finding 1).
+(from `LO_T2_C_Packing`), `integral_sqrt_mul_sqrt_le` (from `LO_T2_C_Sobolev`).
 -/
 
 open MeasureTheory Set Filter

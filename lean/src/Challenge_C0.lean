@@ -58,7 +58,7 @@ import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Positivity
 import Mathlib.Topology.Semicontinuity.Basic
 
-/- Chair, 26 Nov 2026: this module imports the union of the Mathlib modules used by the solution tree
+/- This module imports the union of the Mathlib modules used by the solution tree
    (LO1486_*, LO_C0_*, VerificationAudit_C0), so that the statements below elaborate in the same Mathlib
    environment as their proofs. A smaller import set makes Lean choose different (definitionally equal)
    instance paths, e.g. the norm on ℂ via NormedField instead of CommCStarAlgebra, and con-leche

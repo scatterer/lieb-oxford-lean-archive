@@ -1,7 +1,7 @@
 import LO_T2O_GEO_Averages
 import LO_T2O_GEO_Clamp
 
-/-! Lemma F: a bad observation forces a local energy in a band of comparable radii. -/
+/-! Lemma S13 of the Supplemental Material: at an observation point outside the good set, the local energy in a band of comparable radii is bounded below. -/
 
 open MeasureTheory Set
 open scoped Classical ENNReal Gradient

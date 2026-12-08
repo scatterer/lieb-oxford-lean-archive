@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Fresh replay of a slim package on Lean v4.36.0 / Mathlib v4.36.0 (chair, 26 Nov 2026).
+# Fresh replay of a slim package on Lean v4.36.0 / Mathlib v4.36.0.
 #
 #   bash replay_436.sh <workspace-dir> [module-order-file]
 #

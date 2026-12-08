@@ -13,7 +13,7 @@ $$D[\rho]\le V_{ee}+C\,I[\rho].$$
 | Theorem 1 | $C_0=\frac{9}{10}(4\pi/3)^{1/3}\simeq1.4508$ | `lean/src/Challenge_C0.lean` |
 | Theorem 2 | $C_0-\delta_{\rm F}$, $\delta_{\rm F}=4835975862049408\times10^{-38}$ | `lean/src/Challenge_T2O.lean` |
 
-The Letter states Theorem 2 with $\delta=3\times10^{-23}(4\pi/3)^{1/3}$; the formal decrement $\delta_{\rm F}$ is a rational number slightly smaller than $\delta$. Each statement file gives the theorem in four forms: real-valued integrals with finiteness hypotheses, $\rho\in L^{4/3}$ with an extended pair energy, normalized spinor wave functions of $N\ge1$ electrons with energies in $[0,\infty]$, and probability laws of $N\ge0$ positions with an integrable marginal density. Each file also contains a non-vacuity witness (an antisymmetric two-electron spin-½ state) and a converse (one electron with a uniform density in a ball). `Challenge_C0.lean` also states the weaker constant $4513/(5000c)$, which follows from Theorem 1.
+The Letter states Theorem 2 with $\delta=3\times10^{-23}(4\pi/3)^{1/3}$; the formal decrement $\delta_{\rm F}$ is a rational number slightly smaller than $\delta$. Each statement file gives the theorem in four forms: real-valued integrals with finiteness hypotheses, $\rho\in L^{4/3}$ with an extended pair energy, normalized spinor wave functions of $N\ge1$ electrons with energies in $[0,\infty]$, and probability laws of $N\ge0$ positions with an integrable marginal density. Each file also contains a nonvacuity witness (an antisymmetric two-electron spin-½ state) and a converse (one electron with a uniform density in a ball). `Challenge_C0.lean` also states the weaker constant $4513/(5000c)$, which follows from Theorem 1.
 
 The statement files import only Mathlib and present the targets with `sorry`. The proofs are exported by `lean/src/VerificationAudit_C0.lean` (9 theorems) and `lean/src/VerificationAudit_T2O.lean` (5 theorems); the 73 proof modules never import the statement files.
 
@@ -48,13 +48,18 @@ git clone --depth 1 --branch v4.36.0 https://github.com/leanprover-community/mat
 bash lean/scripts/replay_portable.sh lean "$work/mathlib4"
 ```
 
-The script checks the toolchain and Mathlib commits, the 77 source hashes and the module order, compiles every module in order, checks that the only warnings are the 14 `sorry` placeholders of the statement files, and runs `leanchecker -v` on the 75 proof and audit modules. A serial replay takes about 30 minutes once the Mathlib cache is in place.
+The script checks the toolchain and Mathlib commits, the 77 source hashes and the module order, compiles every module in order, checks that the only warnings are the 14 `sorry` placeholders of the statement files, and runs `leanchecker -v` on the 75 proof and audit modules. A serial replay takes 17–30 minutes once the Mathlib cache is in place (17 min 15 s in the v1.1 certification, 29 min 44 s in v1.0).
 
 ## Certification record
 
-On 30 November 2026 the development was certified with four proof checkers: Lean's kernel (`leanchecker --fresh`), `nanoda` 0.4.32, `lean4lean` and `con-leche --verified`. All 14 exported theorems depend only on the axioms `propext`, `Quot.sound` and `Classical.choice`. The exported theorems were matched to the statement files with two comparison tools, `con-leche --compare` (9/9 and 5/5) and `lake comparator --paranoid`. Details, timings and export hashes are in `lean/cert/README.md`. The NDJSON exports themselves are not included; their hashes are recorded.
+Release v1.1 was certified on 7 December 2026 (release v1.0 on 30 November 2026) with four proof checkers: Lean's kernel (`leanchecker --fresh`), `nanoda` 0.4.32, `lean4lean` and `con-leche --verified`. All 14 exported theorems depend only on the axioms `propext`, `Quot.sound` and `Classical.choice`. The exported theorems were matched to the statement files with two comparison tools, `con-leche --compare` (9/9 and 5/5) and `lake comparator --paranoid`. Details, timings and export hashes are in `lean/cert/README.md`. The NDJSON exports themselves are not included; their hashes are recorded.
 
 The checkers test the implementation of type checking on one formal development; they are not independent mathematical derivations. The correspondence between the written proofs and the Lean declarations, and the differences between written and formal statements, are given in Section S3 and Table S2 of the Supplemental Material.
+
+## Releases
+
+- **v1.1** (7 December 2026): comment-only revision of v1.0. Internal working labels were removed from comments, comments that referred to earlier lemma numbers now give the numbers of the Supplemental Material, and one attribution in a comment was corrected. No declaration, statement or proof changed: with comments removed, every source file is identical to v1.0, and the NDJSON exports of both audit modules and of both statement files have the same SHA-256 hashes as in v1.0. The full replay and certification were repeated (`lean/cert/`).
+- **v1.0** (7 December 2026): first release; certification of 30 November 2026.
 
 ## Licence
 

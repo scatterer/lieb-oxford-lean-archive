@@ -1,6 +1,6 @@
 import LO_T2O_GEO_Common
 
-/-! Lemma E: a single stable observation provides comparison balls for both integrals. -/
+/-! Lemma S12 of the Supplemental Material: one stable observation point supplies comparison balls for both integrals. -/
 
 open MeasureTheory Set
 open scoped Classical ENNReal

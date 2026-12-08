@@ -1,7 +1,7 @@
 import LO_T2O_Statement
 import LO_T2O_Helpers
 
-/-! Shared geometry and the radius-weighted Tonelli estimate for Lemmas D and F. -/
+/-! Shared geometry and the radius-weighted Tonelli estimate for Lemmas S11 and S13 of the Supplemental Material. -/
 
 open MeasureTheory Set
 open scoped Classical ENNReal

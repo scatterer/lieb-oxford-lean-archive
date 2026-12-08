@@ -1,6 +1,6 @@
-# Certification Record: Unified Holistic `submission_v3` (77 modules)
+# Certification record of release v1.1 (77 modules)
 
-**Date:** 30 November 2026
+**Date:** 7 December 2026 (release v1.1; workspace `final_submission_v4`). Release v1.0 was certified on 30 November 2026 (workspace `final_submission_v3`); its timings are kept in the table below for comparison.
 **Host:** a Linux build host (nice 19)
 **Toolchain:** Lean `v4.36.0` (commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`, Release) + stock Mathlib `v4.36.0`
 **Tree size:** **77 modules**, **37,132 lines** (`Challenge_C0.lean`, `Challenge_T2O.lean`, 73 proof modules, `VerificationAudit_C0.lean`, `VerificationAudit_T2O.lean`)
@@ -10,12 +10,28 @@
 ## Frozen Challenge Integrity
 
 `Challenge_C0.lean` and `Challenge_T2O.lean` are byte-identical to the frozen public specifications over stock Mathlib:
-- `Challenge_C0.lean`: `45ba4df07a72783424dd5753ec97829f3bd5adec6cf0283c59d9d3f1dec208b1`
+- `Challenge_C0.lean`: `a76df950cb5a5a03c27e4524c94569859322cffc9f8b5efce318ea2e4d4d1e62` (v1.1; header comment edited. v1.0: `45ba4df07a72783424dd5753ec97829f3bd5adec6cf0283c59d9d3f1dec208b1`)
 - `Challenge_T2O.lean`: `ddf428c5fff6fa2a93a6377df1b78237c57a2940a6a5141086a7f939929a3f60`
 
 Every module hash is recorded in `../SHA256SUMS` (verified via `(cd src && sha256sum -c ../SHA256SUMS)`).
 
-## Certification Summary
+## Release v1.1 (7 December 2026)
+
+Comment-only revision of v1.0 (18 files). With comments removed, every source is identical to v1.0. All stages were rerun on the build host at nice 19:
+
+| Stage | Result | Wall time (v1.1) |
+|---|---|---|
+| Fresh serial replay, 77 modules, `leanchecker -v` on 75 | PASS (`rc=0`) | 17 min 15 s |
+| `leanchecker --fresh`, `VerificationAudit_T2O` / `_C0` | PASS / PASS | 646.82 s / 645.53 s |
+| `nanoda` 0.4.32 | PASS / PASS | 12.95 s / 12.67 s |
+| `lean4lean` (`arena-v4.36.0`) | PASS / PASS | 139.84 s / 136.55 s |
+| `con-leche --verified` (commit `cfa7cd1`) | PASS / PASS | 6.41 s / 6.40 s |
+| `con-leche --verified --compare` | 5/5 and 9/9 justified | 8.76 s / 8.66 s |
+| `lake comparator --paranoid` | PASS / PASS | 542 s / 529 s |
+
+The SHA-256 hashes of all six NDJSON exports listed below are identical in v1.0 and v1.1. The logs in this folder are those of the v1.1 run.
+
+## Certification summary of release v1.0 (30 November 2026)
 
 | Stage | Target | Result | Wall Time | Peak RSS / Notes |
 |---|---|---|---|---|

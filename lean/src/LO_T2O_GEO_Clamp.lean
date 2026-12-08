@@ -1,6 +1,6 @@
 import LO_T2O_GEO_Common
 
-/-! Lemma F.1: a continuously differentiable clamp. Its two ramps use one thousandth
+/-! Proof of Lemma S13 of the Supplemental Material (smoothed clamp): a continuously differentiable clamp. Its two ramps use one thousandth
 of the reciprocal-radius interval each. The resulting loss fits within the numerical
 margin of the local energy estimate. -/
 

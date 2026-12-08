@@ -24,7 +24,7 @@ Assembles:
   `C_LO ≤ C₀ = 9 / (10 * (3 / (4 * π)) ^ (1 / 3))`, proved directly from the exact many-body
   overlap identity (`T2.B.overlap_of`), the two-sided trial bound (`T2.A.trial`), the Euler
   deficit (`C0.Z.l16_of`), the `α = 199 / 200` concavity comparison (`T2.A.reserves`), and the
-  `N`-body closure (`T2.A.closure`) — sharing the exact same route as Theorem 2 and Proposition S7;
+  `N`-body closure (`T2.A.closure`) — sharing the exact same route as Theorem 2 and Proposition S8 of the Supplemental Material;
 - The weaker two-sided bound `LiebOxford.liebOxford_1454984` by monotonicity (`9 / 10 ≤ 4513 / 5000`).
 -/
 
@@ -71,7 +71,7 @@ open LiebOxford.Blueprint.T2
 
 /-- Smooth raw `N`-body bound at the ion-sphere constant `9 / 10`, directly from Eq. (6)
 (`T2.B.overlap_of`), the two-sided trial bound (`T2.A.trial`), Euler deficit (`Z.l16_of`),
-and the `α = 199 / 200` concavity comparison (`T2.A.reserves`), matching Proposition S7. -/
+and the `α = 199 / 200` concavity comparison (`T2.A.reserves`), matching Proposition S8 of the Supplemental Material. -/
 private theorem smooth_C0_raw : SmoothRawNBodyBound (9 / 10) := by
   intro N h P hN _hSmooth ⟨cap, decay, hh⟩ hState
   have ht := trialDensity_of_rawState hN hh hState

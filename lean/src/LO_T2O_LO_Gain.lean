@@ -1,12 +1,12 @@
 import LO_T2O_Statement
 
 /-!
-# Lemma H: Uniform Gain (`T2OGainStatement`)
+# Proposition S15: Uniform Gain (`T2OGainStatement`)
 
 Proves `LiebOxford.Blueprint.T2O.LO.gain_of : T2OPerChargeStatement → T2OGlobalTestStatement →
-T2OGainStatement` (paper Lemma H of `OC_PROOF.md`). Splits on `oEulerDeficit h < oTau * raw.power h`:
+T2OGainStatement` (Proposition S15 of the Supplemental Material). Splits on `oEulerDeficit h < oTau * raw.power h`:
 if the Euler deficit is large, `oReserveOne h` alone supplies at least `5·10⁻¹⁷ I`; otherwise
-Lemma A bounds `∫ q_u⁴ ≥ (99/100) I` on `oWindow`, and integrating Lemma G against `W(u)` over
+Lemma S9 bounds `∫ q_u⁴ ≥ (99/100) I` on `oWindow`, and integrating Lemma S14 against `W(u)` over
 `oWindow` yields `oRawDelta * raw.power h ≤ oReserveOne h + oReserveTwo h + meanOverlap h P`.
 -/
 
@@ -224,8 +224,8 @@ private lemma oCL_le_on_oWindow {u : ℝ} (hu : u ∈ oWindow) : oCL u ≤ 15 * 
         div_le_div_of_nonneg_right (mul_le_mul_of_nonneg_left hPack_le (by norm_num)) (by positivity)
     _ ≤ 15 * 10 ^ 18 := hnum
 
-/-- Paper Lemma H (`T2OGainStatement`): assembles the uniform raw gain `3·10⁻²³ I` from the
-per-charge inequality (Lemma G) and the global test (Lemma A). -/
+/-- Proposition S15 (`T2OGainStatement`): assembles the uniform raw gain `3·10⁻²³ I` from the
+per-charge inequality (Lemma S14) and the global test (Lemma S9). -/
 theorem gain_of (hG : T2OPerChargeStatement) (hA : T2OGlobalTestStatement) : T2OGainStatement := by
   intro N h P cap decay hN hh hState
   have ht : TrialDensity h cap decay := trialDensity_of_rawState hN hh hState
@@ -247,7 +247,7 @@ theorem gain_of (hG : T2OPerChargeStatement) (hA : T2OGlobalTestStatement) : T2O
     unfold oReserveTwo oLambdaTwo t2LambdaTwo
     linarith
   by_cases hJ : oEulerDeficit h < oTau * raw.power h
-  · -- Case 2: small Euler deficit; combine Lemmas A and G integrated against W over oWindow.
+  · -- Case 2: small Euler deficit; combine Lemmas S9 and S14 integrated against W over oWindow.
     have hE_int_du : Integrable (fun u => ∫ y, derivativeReserveKernel h (u, y) ∂ν) du :=
       hderiv_int.integral_prod_left
     have hE_int_win : IntegrableOn (fun u => ∫ y, derivativeReserveKernel h (u, y) ∂ν) oWindow volume :=

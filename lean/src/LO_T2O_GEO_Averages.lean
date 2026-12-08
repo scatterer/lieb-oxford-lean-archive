@@ -1,6 +1,6 @@
 import LO_T2O_GEO_Lines
 
-/-! Ball averages and the two local energy estimates in Lemma F. -/
+/-! Ball averages and the two local energy estimates in the proof of Lemma S13 of the Supplemental Material. -/
 
 open MeasureTheory Set
 open scoped ENNReal
@@ -26,7 +26,7 @@ private theorem integrable_bounded {α : Type*} [MeasurableSpace α] {μ : Measu
   refine (integrable_const C).mono' hf.aestronglyMeasurable ?_
   simpa only [Real.norm_eq_abs] using hC
 
-/-- Lemma F.2. The upper gradient is averaged on each ray and then over the unit sphere. -/
+/-- Proof of Lemma S13 (radial averaging). The upper gradient is averaged on each ray and then over the unit sphere. -/
 theorem point_ballAverage_le {h g : R3 → ℝ} (hh : ContDiff ℝ 1 h) (hg : Continuous g)
     (hgrad : ∀ x, ‖fderiv ℝ h x‖ ≤ g x) {L b ρ : ℝ} (hgL : ∀ x, g x ≤ L)
     (hb : 0 < b) (hbρ : b ≤ ρ) (v : R3) :
@@ -106,7 +106,7 @@ theorem point_ballAverage_le {h g : R3 → ℝ} (hh : ContDiff ℝ 1 h) (hg : Co
   rw [hid, abs_div, abs_of_pos (pow_pos hρ 3), ← hK, div_le_iff₀ (pow_pos hρ 3)]
   exact abs_integral_le_integral_abs.trans (hradial.trans_eq (mul_comm _ _))
 
-/-- Lemma F.3. Translate the averaging ball along the line between its two centres. -/
+/-- Proof of Lemma S13 (translation of balls). Translate the averaging ball along the line between its two centres. -/
 theorem ballAverage_change_le {h g : R3 → ℝ} (hh : ContDiff ℝ 1 h) (hg : Continuous g)
     (hgrad : ∀ x, ‖fderiv ℝ h x‖ ≤ g x) {L ρ R : ℝ} (hgL : ∀ x, g x ≤ L)
     (hρ : 0 < ρ) (y z : R3)
