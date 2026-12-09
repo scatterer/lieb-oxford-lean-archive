@@ -67,4 +67,4 @@ The Lean sources and scripts are released under the Apache License 2.0 (`LICENSE
 
 ## Citation
 
-G. K. Pálsson, *The Lieb–Oxford Constant Lies Below the Ion-Sphere Value* (2026), submitted to Physical Review Letters. [arXiv identifier and DOI to be added.]
+G. K. Pálsson, *The Lieb–Oxford Constant Lies Below the Ion-Sphere Value*, arXiv:2612.12980 (2026), https://arxiv.org/abs/2612.12980.
